@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100">
+    <ellipse rx="25%" ry="25%"/>
+    <ellipse rx="25%" ry="auto"/>
+    <ellipse rx="auto" ry="25%"/>
+    <ellipse rx="25%"/>
+    <ellipse ry="25%"/>
+    <ellipse rx="25%" ry="25px"/>
+    <ellipse rx="calc(25% + 1px)" ry="calc(25% + 1px)"/>
+    <ellipse rx="0%" ry="0%"/>
+    <ellipse rx="0" ry="0"/>
+    <ellipse rx="25px" ry="25px"/>
+</svg>
+
+@@@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100">
+    <ellipse rx="25%" ry="25%"/>
+    <ellipse rx="25%" ry="auto"/>
+    <ellipse rx="auto" ry="25%"/>
+    <ellipse rx="25%"/>
+    <ellipse ry="25%"/>
+    <ellipse rx="25%" ry="25px"/>
+    <ellipse rx="calc(25% + 1px)" ry="calc(25% + 1px)"/>
+    <ellipse rx="0%" ry="0%"/>
+    <circle r="0"/>
+    <circle r="25px"/>
+</svg>

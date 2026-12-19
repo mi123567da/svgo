@@ -23,8 +23,13 @@ export const fn = () => {
             rx === 'auto' ||
             ry === 'auto' // SVG2
           ) {
-            node.name = 'circle';
             const radius = rx === 'auto' ? ry : rx;
+            // Percentages use the viewport width for rx, height for ry,
+            // and normalized diagonal for r.
+            if (radius.includes('%')) {
+              return;
+            }
+            node.name = 'circle';
             delete node.attributes.rx;
             delete node.attributes.ry;
             node.attributes.r = radius;
